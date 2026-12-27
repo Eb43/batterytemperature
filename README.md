@@ -25,6 +25,7 @@ Or download the latest APK from the [Releases Section](https://github.com/Eb43/b
 - Temperature shown in **status bar, notification, and app screen**.
 - Temperature alarm
 - Temperaturre logging in CSV file for analysis in Excel or other analytics tool
+- Quick access to the CSV log file with a single tap on file's address to open the file
 - Autostart on boot – always running when your phone is on.  
 - Exits fully on button press, freeing memory.  
 - Extremely low RAM consumption, ideal for older devices.  
