@@ -110,7 +110,7 @@ The `temp` file reports values in **tenths of degrees Celsius**. Example:
 
 ## 📝 Summary
 
-The **Battery Temperature Display** app is both a **safety tool** and a **multi-purpose temperature monitoring solution**.  
+The **Battempa Battery Temperature Display** app is both a **safety tool** and a **multi-purpose temperature monitoring solution**.  
 It helps users:  
 
 - 🔋 Protect their smartphone’s battery health.  
