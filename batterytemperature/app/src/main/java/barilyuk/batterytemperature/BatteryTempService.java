@@ -233,7 +233,7 @@ public class BatteryTempService extends Service {
         PendingIntent pendingIntent = PendingIntent.getActivity(this, 0, notificationIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
         // For icon, extract numeric part from displayTemp
-        String numericPart = displayTemp.replaceAll("[^\\d.-]", "");
+        String numericPart = displayTemp.replace(',', '.').replaceAll("[^\\d.-]", "");
         int tempInt = Math.round(Float.parseFloat(numericPart));
         String shorttemperatureText = String.valueOf(tempInt);
 

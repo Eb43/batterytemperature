@@ -3,7 +3,7 @@
     <string name="eb43githubio">Eugen Barilyuk     eb43.github.io</string>
 
     <!-- Main Activity -->
-    <string name="battery_temperature_label">Battery Temperature:</string>
+    <string name="battery_temperature_label">Battery &#10;Temperature</string>
     <string name="log_for_label">Log for:</string>
     <string name="start_logging">Start Logging</string>
     <string name="stop_logging">Stop Logging</string>
@@ -59,4 +59,5 @@
         <item>°F</item>
         <item>K</item>
     </string-array>
+    <string name="floating_overlay_checkbox">Show temperature in floating overlay</string>
 </resources>

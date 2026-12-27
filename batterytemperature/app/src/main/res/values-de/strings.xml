@@ -2,7 +2,7 @@
     <string name="app_name">Battempa</string>
 
     <!-- Main Activity -->
-    <string name="battery_temperature_label">Batterietemperatur:</string>
+    <string name="battery_temperature_label">Batterietemperatur</string>
     <string name="log_for_label">Protokoll für:</string>
     <string name="start_logging">Protokollierung starten</string>
     <string name="stop_logging">Protokollierung stoppen</string>

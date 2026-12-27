@@ -26,41 +26,48 @@
 
     <ImageView
         android:id="@+id/appIcon"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8sp"
-        android:scaleX="1.2"
-        android:scaleY="1.2"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="8dp"
+        android:scaleType="fitCenter"
         android:src="@mipmap/ic_launcher"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintRight_toRightOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintEnd_toStartOf="@id/batvoltageTextView"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintHorizontal_weight="1" />
 
     <TextView
         android:id="@+id/batvoltageTextView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="0dp"
+        android:includeFontPadding="true"
+        android:autoSizeMaxTextSize="34sp"
+        android:autoSizeMinTextSize="25sp"
+        android:autoSizeStepGranularity="1sp"
+        android:autoSizeTextType="uniform"
         android:text="@string/battery_temperature_label"
-        android:textAlignment="center"
-        android:textSize="34sp"
+        android:textAlignment="gravity"
+        android:gravity="left"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintRight_toRightOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/appIcon"
-        app:layout_constraintVertical_bias="0.168" />
-
+        app:layout_constraintHorizontal_weight="2"
+        android:maxLines="2"
+        android:breakStrategy="simple"
+        app:layout_constraintStart_toEndOf="@id/appIcon"
+        app:layout_constraintTop_toTopOf="@id/appIcon"
+        app:layout_constraintBottom_toBottomOf="@id/appIcon"
+        />
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/temperatureRowContainer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@+id/batvoltageTextView"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        app:layout_constraintTop_toBottomOf="@id/appIcon">
 
         <TextView
             android:id="@+id/temperatureTextView"
@@ -69,23 +76,23 @@
             android:text="🌡 -1 ℃ "
             android:textAlignment="center"
             android:textSize="40sp"
-            app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintStart_toStartOf="parent" />
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <Spinner
             android:id="@+id/temperatureScaleSpinner"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textSize="40sp"
             android:minWidth="0dp"
             android:paddingStart="0dp"
-            android:paddingEnd="0dp"
             android:paddingLeft="0dp"
+            android:paddingEnd="0dp"
             android:paddingRight="0dp"
+            android:textSize="40sp"
+            app:layout_constraintBottom_toBottomOf="@id/temperatureTextView"
             app:layout_constraintStart_toEndOf="@id/temperatureTextView"
-            app:layout_constraintTop_toTopOf="@id/temperatureTextView"
-            app:layout_constraintBottom_toBottomOf="@id/temperatureTextView" />
+            app:layout_constraintTop_toTopOf="@id/temperatureTextView" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -138,6 +145,8 @@
     </LinearLayout>
 
     <TextView
+        android:drawableStart="@android:drawable/ic_menu_view"
+        android:drawablePadding="8dp"
         android:id="@+id/logFilePathTextView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -155,6 +164,8 @@
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/parent_linear_layout" />
+
+
 
     <LinearLayout
         android:id="@+id/temperatureAlarmRow"
@@ -238,6 +249,19 @@
             android:text="+" />
 
     </LinearLayout>
+
+    <!-- Floating Overlay Checkbox Patch -->
+    <!--
+    <CheckBox
+        android:id="@+id/floatingOverlayCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/floating_overlay_checkbox"
+        app:layout_constraintBottom_toTopOf="@+id/controlRow"
+        app:layout_constraintStart_toStartOf="parent" />
+-->
 
     <LinearLayout
         android:id="@+id/controlRow"

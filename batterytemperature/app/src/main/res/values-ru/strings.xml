@@ -2,7 +2,7 @@
     <string name="app_name">Battempa</string>
     
     <!-- Main Activity -->
-    <string name="battery_temperature_label">Температура Батареи:</string>
+    <string name="battery_temperature_label">Температура &#10;Батареи</string>
     <string name="log_for_label">Записать:</string>
     <string name="start_logging">Начать Запись</string>
     <string name="stop_logging">Остановить Запись</string>

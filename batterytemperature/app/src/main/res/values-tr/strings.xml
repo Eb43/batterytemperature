@@ -2,7 +2,7 @@
     <string name="app_name">Battempa</string>
 
     <!-- Main Activity -->
-    <string name="battery_temperature_label">Batarya sıcaklığı:</string>
+    <string name="battery_temperature_label">Batarya &#10;sıcaklığı</string>
     <string name="log_for_label">Kayıt süresi:</string>
     <string name="start_logging">Kaydı başlat</string>
     <string name="stop_logging">Kaydı durdur</string>
