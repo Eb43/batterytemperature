@@ -3,3 +3,5 @@ V1.5 changes:
 • Fixed notification icon displaying decimals for Celsius. Three digit number is less visible in constrained space. Now the temperature is displayed with only integer digits, making the value appear bigger on screen for better readability
 
 • The text right to the app icon now scales automatically to fitwithin its text box while preserving larger font for readability
+
+• Overall reworked the layout constraints to better respect screen scale.
