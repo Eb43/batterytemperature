@@ -17,7 +17,10 @@
         android:text="Eugen Barilyuk     eb43.github.io"
         android:textAlignment="center"
         android:textColor="#7B7F80"
-        android:textSize="14sp"
+        android:autoSizeMaxTextSize="14sp"
+        android:autoSizeMinTextSize="5sp"
+        android:autoSizeStepGranularity="1sp"
+        android:autoSizeTextType="uniform"
         app:layout_constraintBottom_toTopOf="@+id/controlRow"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintLeft_toLeftOf="parent"
@@ -45,7 +48,7 @@
         android:layout_marginTop="0dp"
         android:includeFontPadding="true"
         android:autoSizeMaxTextSize="34sp"
-        android:autoSizeMinTextSize="25sp"
+        android:autoSizeMinTextSize="16sp"
         android:autoSizeStepGranularity="1sp"
         android:autoSizeTextType="uniform"
         android:text="@string/battery_temperature_label"
@@ -104,9 +107,10 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/temperatureRowContainer" />
 
+
     <LinearLayout
         android:id="@+id/parent_linear_layout"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="22dp"
         android:gravity="center_vertical"
@@ -115,32 +119,59 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tempChart">
 
+        <!-- Log duration label -->
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="2"
             android:text="@string/log_for_label"
-            android:textSize="16sp" />
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="7sp"
+            android:autoSizeStepGranularity="1sp"
+            android:autoSizeTextType="uniform" />
 
+        <!-- Duration input -->
         <EditText
             android:id="@+id/durationEditText"
-            android:layout_width="40dp"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="0.8"
+            android:gravity="center"
             android:hint="1"
             android:inputType="number"
-            android:textSize="16sp" />
+            android:textSize="16sp"
+            android:singleLine="true" />
 
+        <!-- Time unit -->
         <Spinner
             android:id="@+id/timeUnitSpinner"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="8dp"
-            android:layout_marginRight="8dp" />
+            android:layout_weight="1.8"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp" />
 
+        <!-- Start/Stop button -->
         <Button
             android:id="@+id/startStopLoggingButton"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="@string/start_logging" />
+            android:layout_weight="2.4"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:singleLine="false"
+            android:maxLines="2"
+            android:breakStrategy="simple"
+            android:ellipsize="end"
+            android:text="@string/start_logging"
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="7sp"
+            android:autoSizeStepGranularity="1sp"
+            android:autoSizeTextType="uniform" />
 
     </LinearLayout>
 
@@ -183,7 +214,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/ring_alarm_at"
-            android:textSize="16sp" />
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp" />
 
         <EditText
             android:id="@+id/temperatureThresholdEditText"
@@ -206,7 +239,13 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
             android:text="@string/enable_temperature_alarm"
-            android:textSize="14sp" />
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp"
+            android:maxLines="2"
+            android:breakStrategy="simple"
+            android:autoSizeTextType="uniform"
+            />
 
     </LinearLayout>
 
@@ -226,13 +265,18 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Icon text size:"
-            android:textSize="16sp" />
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp"/>
 
         <Button
             android:id="@+id/iconScaleMinusButton"
             android:layout_width="40dp"
             android:layout_height="wrap_content"
-            android:text="-" />
+            android:text="-"
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp"/>
 
         <TextView
             android:id="@+id/iconScaleTextView"
@@ -240,13 +284,18 @@
             android:layout_height="wrap_content"
             android:gravity="center"
             android:text="100%"
-            android:textSize="16sp" />
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp" />
 
         <Button
             android:id="@+id/iconScalePlusButton"
             android:layout_width="40dp"
             android:layout_height="wrap_content"
-            android:text="+" />
+            android:text="+"
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="5sp"
+            android:autoSizeStepGranularity="1sp"/>
 
     </LinearLayout>
 
@@ -263,93 +312,109 @@
         app:layout_constraintStart_toStartOf="parent" />
 -->
 
+
     <LinearLayout
         android:id="@+id/controlRow"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginEnd="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-
-
         <!-- Auto Start Checkbox -->
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:gravity="start">
-        <CheckBox
-            android:id="@+id/autostartCheckBox"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="16dp"
-            android:autoSizeMaxTextSize="15sp"
-            android:autoSizeMinTextSize="5sp"
-            android:autoSizeTextType="uniform"
-            android:text="@string/enable_auto_start"
-            />
-    </LinearLayout>
+            android:layout_weight="1"
+            android:gravity="start|center_vertical">
+
+            <CheckBox
+                android:id="@+id/autostartCheckBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:autoSizeMaxTextSize="14sp"
+                android:autoSizeMinTextSize="5sp"
+                android:autoSizeStepGranularity="1sp"
+                android:autoSizeTextType="uniform"
+                android:text="@string/enable_auto_start"
+                android:maxLines="3"
+                android:breakStrategy="simple"/>
+        </LinearLayout>
 
         <!-- Kill Exit Button -->
         <Button
             android:id="@+id/exitButton"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="16dp"
-            android:autoSizeMaxTextSize="27sp"
-            android:autoSizeMinTextSize="8sp"
+            android:layout_weight="1"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:autoSizeMaxTextSize="18sp"
+            android:autoSizeMinTextSize="5sp"
             android:autoSizeTextType="uniform"
             android:backgroundTint="?attr/colorPrimary"
             android:textColor="?attr/colorOnPrimary"
             android:layoutDirection="inherit"
-            android:padding="10dp"
-            android:paddingStart="10dp"
-            android:paddingLeft="10dp"
-            android:paddingTop="10dp"
-            android:paddingEnd="10dp"
-            android:paddingRight="10dp"
-            android:paddingBottom="10dp"
+            android:padding="4dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
             android:text="@string/kill_app_exit"
-            android:textAlignment="center"
-            />
+            android:textAlignment="center" />
 
-        <!-- RadioGroup stacked vertically -->
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:gravity="end">
-        <RadioGroup
-            android:id="@+id/textColorRadioGroup"
-            android:layout_width="wrap_content"
+        <!-- RadioGroup must stay vertical-->
+        <LinearLayout
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:layout_weight="1"
+            android:gravity="end|center_vertical">
 
-            <TextView
-                android:id="@+id/radioLabel"
+            <RadioGroup
+                android:id="@+id/textColorRadioGroup"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="4dp"
-                android:text="@string/notification_icon_text_color"
-                />
+                android:orientation="vertical">
 
-            <RadioButton
-                android:id="@+id/radioBlack"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:checked="true"
-                android:text="@string/black" />
+                <TextView
+                    android:id="@+id/radioLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="2dp"
+                    android:autoSizeMaxTextSize="14sp"
+                    android:autoSizeMinTextSize="5sp"
+                    android:autoSizeTextType="uniform"
+                    android:singleLine="false"
+                    android:maxLines="2"
+                    android:breakStrategy="simple"
+                    android:text="@string/notification_icon_text_color" />
 
-            <RadioButton
-                android:id="@+id/radioWhite"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/white" />
-        </RadioGroup>
-    </LinearLayout>
+                <RadioButton
+                    android:id="@+id/radioBlack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/black"
+                    android:autoSizeMaxTextSize="14sp"
+                    android:autoSizeMinTextSize="7sp"
+                    android:autoSizeStepGranularity="1sp"
+                    android:autoSizeTextType="uniform" />
+
+                <RadioButton
+                    android:id="@+id/radioWhite"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/white"
+                    android:autoSizeMaxTextSize="14sp"
+                    android:autoSizeMinTextSize="7sp"
+                    android:autoSizeStepGranularity="1sp"
+                    android:autoSizeTextType="uniform" />
+
+            </RadioGroup>
+        </LinearLayout>
 
     </LinearLayout>
 
