@@ -115,4 +115,15 @@ It helps users:
 
 - 🔋 Protect their smartphone’s battery health.  
 - 🛡 Reduce fire risks.  
-- 📊 Repurpose old phones into environment temperature loggers.  
+- 📊 Repurpose old phones into environment temperature loggers.
+
+---
+
+### 🧩 Technical Details
+
+- v1.0. Initial release. Now Android battery temperature monitoring is done easily and with alarm.
+- v1.1. Added Dark Theme support.
+- v1.2. Added option to get temperature data in Celsius, Fahrenheit, Kelvin temperature scales.
+- v1.3. Added languages. Battempa is available in: English, German, Spanish, Brazilian Portuguese, Polish, Russian, Ukrainian, Turkish.
+- v1.4. New name of the app. BatteryTemperatureDisplay is now Battempa. Added option to select size of the text in the notification icon.
+- v1.5. Fixed notification icon displaying decimals for Celsius. Three digit number is less visible in constrained space. Now the temperature is displayed with only integer digits, making the value appear bigger on screen for better readability. The text right to the app icon now scales automatically to fitwithin its text box while preserving larger font for readability.
